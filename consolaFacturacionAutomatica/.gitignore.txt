@@ -1,0 +1,82 @@
+## Build Folders
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Tt]est[Rr]esult*/
+
+## Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+*.nupkg
+packages/
+.nuget/
+
+## Publish outputs
+publish/
+dist/
+out/
+
+## Logs
+*.log
+*.tlog
+
+## Temporary files
+*.tmp
+*.temp
+~$*
+*.cache
+*.snl
+
+## Compiled source
+*.dll
+*.exe
+*.pdb
+*.mdb
+
+## Code analysis results
+*.codeanalysis
+
+## OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## Backup files
+*.bak
+*.backup
+
+## Rider / JetBrains
+.idea/
+*.iml
+
+## Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+## DevExpress files
+DXExperience-*
+DevExpress-*
+*.bak
+*.ldf
+*.mdf
+
+# Publish settings (sensitive info)
+*.publishsettings
+
+## Config sensitive environments (optional)
+appsettings.Development.json
+appsettings.Local.json
+
+# IIS Express
+iisexpress/
+*.vspscc
+*.vssscc
